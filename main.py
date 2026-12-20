@@ -181,6 +181,7 @@ circle(560,162,17,C("#fff3c4"))
 poly([(500,160),(620,160),(760,700),(360,700)],mix(C("#54688f"),C("#ffe9a8"),0.10))
 # ---- dog bridge, belly up ----
 ellipse(560,920,330,40,C("#7d5433"))
+circle(180,950,6,C("#7d5433")); circle(930,960,6,C("#7d5433"))
 # tail wagging right
 curve([(828,742),(922,700),(958,616)],52,GOLD_D); curve([(828,742),(922,700),(958,616)],38,GOLD)
 ring(958,616,58,58,9,GOLD,300,400)
@@ -265,5 +266,6 @@ ellipse(512,430,24,15,mix(GREY,PINK,0.6)); ellipse(644,430,24,15,mix(GREY,PINK,0
 # sparkles of triumph
 for (x,y,r) in [(452,330,16),(760,250,18),(330,410,13)]:
     star(x,y,r,C("#ffd93c"))
+heart(700,190,18,PINK)
 if __name__=="__main__":
     save()
