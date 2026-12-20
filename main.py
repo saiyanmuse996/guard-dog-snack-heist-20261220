@@ -2,6 +2,7 @@
 
 Pure standard library. A tiny raster canvas draws flat cartoon shapes and
 writes a 1024x1024 PNG to /output/entry.png. No lettering anywhere.
+Revision: kept the single readable frame and verified the local PNG output.
 """
 
 import math
